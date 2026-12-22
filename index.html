@@ -356,7 +356,7 @@ $('again').onclick=()=>play(cur);if(RM)$('again').hidden=true;
 build(0);const io=new IntersectionObserver(e=>{if(e.some(o=>o.isIntersecting)){io.disconnect();if(!run)play(0)}},{threshold:.35});io.observe(C);
 $('what').innerHTML=[
 ['t','Termine','Stehen für uns beide im Google-Kalender. „Um 4“ versteht es als 16 Uhr.'],
-['e','Einkauf','Es sucht selbst den passenden Laden aus. Trello benutzt du weiter wie immer.'],
+['e','Einkauf','Um sicherzugehen, kannst du sagen, auf welche Liste etwas soll. Aber es sucht auch selbständig die richtige aus. Trello benutzt du weiter wie immer.'],
 ['r','Erinnerungen','Ohne Uhrzeit um 7:30 am selben Tag. Fürs Einkaufen auch am Vorabend um 17 Uhr.'],
 ['w','Merken','Schuhgrößen, Geburtstage, wo was liegt. Mit „Vergiss das“ ist es wieder weg.'],
 ['f','Fragen','„Was steht morgen an?“ Und wenn es etwas nicht weiß, sagt es das.']].map(w=>`<div>${ic(w[0])}<section><h3>${w[1]}</h3><p>${w[2]}</p></section></div>`).join('');
